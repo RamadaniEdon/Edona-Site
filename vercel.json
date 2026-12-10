@@ -4,6 +4,10 @@
     {
       "source": "/PDFportfolio",
       "destination": "/portfolio.html"
+    },
+    {
+      "source": "/graphicdesignportfolio",
+      "destination": "/graphicdesignportfolio.html"
     }
   ]
 }
